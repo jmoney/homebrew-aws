@@ -1,6 +1,6 @@
 class AwsSsh < Formula
     desc "SSH wrapper to specify the right ProxyCommand used by aws ssm session manager"
-    homepage "https://www.jmoney.dev"
+    homepage "https://jmoney.monette.io"
     version "0.0.4"
   
     if OS.mac?
